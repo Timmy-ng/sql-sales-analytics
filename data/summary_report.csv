@@ -1,0 +1,138 @@
+Month,Region,Category,TotalQty,TotalRevenue,OrderCount,UniqueCustomers
+2024-01,Gulf Coast,Electronics,10,449.9,1,1
+2024-01,Gulf Coast,Office Supplies,20,699.8,1,1
+2024-01,Mid-Atlantic,Electronics,15,449.85,1,1
+2024-01,Mid-Atlantic,Office Supplies,50,449.5,1,1
+2024-01,Southeast,Electronics,25,2399.75,3,2
+2024-01,Southeast,Furniture,5,1765.0,2,2
+2024-01,Southeast,Office Supplies,30,1275.0,1,1
+2024-02,Gulf Coast,Electronics,14,979.86,1,1
+2024-02,Gulf Coast,Furniture,2,398.0,1,1
+2024-02,Mid-Atlantic,Electronics,9,494.91,1,1
+2024-02,Mid-Atlantic,Furniture,4,716.0,1,1
+2024-02,Mid-Atlantic,Office Supplies,35,1487.5,1,1
+2024-02,Southeast,Electronics,18,539.82,1,1
+2024-02,Southeast,Furniture,8,2492.0,2,2
+2024-02,Southeast,Office Supplies,65,584.35,2,2
+2024-03,Gulf Coast,Electronics,12,659.88,1,1
+2024-03,Gulf Coast,Furniture,3,1347.0,1,1
+2024-03,Gulf Coast,Office Supplies,15,524.85,1,1
+2024-03,Mid-Atlantic,Electronics,20,599.8,1,1
+2024-03,Mid-Atlantic,Office Supplies,45,404.55,1,1
+2024-03,Southeast,Electronics,22,2264.78,3,3
+2024-03,Southeast,Furniture,2,698.0,1,1
+2024-03,Southeast,Office Supplies,60,389.4,1,1
+2024-04,Gulf Coast,Electronics,8,359.92,1,1
+2024-04,Gulf Coast,Furniture,4,796.0,1,1
+2024-04,Mid-Atlantic,Furniture,5,895.0,1,1
+2024-04,Mid-Atlantic,Office Supplies,28,1190.0,1,1
+2024-04,Southeast,Electronics,32,3099.68,3,3
+2024-04,Southeast,Furniture,6,2054.0,2,2
+2024-04,Southeast,Office Supplies,30,389.7,1,1
+2024-05,Gulf Coast,Electronics,13,584.87,1,1
+2024-05,Gulf Coast,Office Supplies,55,494.45,1,1
+2024-05,Mid-Atlantic,Electronics,11,604.89,1,1
+2024-05,Mid-Atlantic,Furniture,3,867.0,1,1
+2024-05,Mid-Atlantic,Office Supplies,32,1360.0,1,1
+2024-05,Southeast,Electronics,16,2869.84,2,2
+2024-05,Southeast,Furniture,3,1047.0,1,1
+2024-05,Southeast,Office Supplies,53,856.97,2,2
+2024-06,Gulf Coast,Furniture,7,2393.0,2,2
+2024-06,Gulf Coast,Office Supplies,22,769.78,1,1
+2024-06,Mid-Atlantic,Electronics,18,1109.82,2,2
+2024-06,Southeast,Electronics,19,2019.81,2,2
+2024-06,Southeast,Furniture,7,1693.0,2,2
+2024-06,Southeast,Office Supplies,22,285.78,1,1
+2024-07,Gulf Coast,Electronics,23,2429.77,2,2
+2024-07,Mid-Atlantic,Furniture,2,698.0,1,1
+2024-07,Mid-Atlantic,Office Supplies,48,431.52,1,1
+2024-07,Southeast,Electronics,21,1034.79,2,2
+2024-07,Southeast,Furniture,8,2792.0,2,2
+2024-07,Southeast,Office Supplies,67,1335.08,2,2
+2024-08,Gulf Coast,Electronics,8,2559.92,1,1
+2024-08,Gulf Coast,Furniture,3,597.0,1,1
+2024-08,Gulf Coast,Office Supplies,28,363.72,1,1
+2024-08,Mid-Atlantic,Electronics,30,1339.7,2,2
+2024-08,Southeast,Electronics,22,1119.78,2,2
+2024-08,Southeast,Furniture,4,1396.0,1,1
+2024-08,Southeast,Office Supplies,54,2174.84,2,2
+2024-09,Gulf Coast,Electronics,11,494.89,1,1
+2024-09,Gulf Coast,Office Supplies,45,292.05,1,1
+2024-09,Mid-Atlantic,Furniture,7,1583.0,2,2
+2024-09,Mid-Atlantic,Office Supplies,20,259.8,1,1
+2024-09,Southeast,Electronics,32,1489.68,3,3
+2024-09,Southeast,Furniture,2,898.0,1,1
+2024-09,Southeast,Office Supplies,52,467.48,1,1
+2024-10,Gulf Coast,Electronics,21,629.79,1,1
+2024-10,Gulf Coast,Furniture,5,2045.0,2,2
+2024-10,Mid-Atlantic,Electronics,22,1109.78,2,2
+2024-10,Southeast,Electronics,17,3439.83,2,2
+2024-10,Southeast,Furniture,5,995.0,1,1
+2024-10,Southeast,Office Supplies,46,1812.31,2,2
+2024-11,Gulf Coast,Electronics,14,629.86,1,1
+2024-11,Gulf Coast,Office Supplies,26,337.74,1,1
+2024-11,Mid-Atlantic,Furniture,3,1047.0,1,1
+2024-11,Mid-Atlantic,Office Supplies,40,359.6,1,1
+2024-11,Southeast,Electronics,26,2904.74,3,3
+2024-11,Southeast,Furniture,9,2271.0,2,2
+2024-11,Southeast,Office Supplies,38,246.62,1,1
+2024-12,Gulf Coast,Electronics,12,839.88,1,1
+2024-12,Gulf Coast,Furniture,2,898.0,1,1
+2024-12,Gulf Coast,Office Supplies,50,449.5,1,1
+2024-12,Mid-Atlantic,Electronics,22,659.78,1,1
+2024-12,Mid-Atlantic,Furniture,4,1156.0,1,1
+2024-12,Southeast,Electronics,18,3009.82,2,2
+2024-12,Southeast,Furniture,4,796.0,1,1
+2024-12,Southeast,Office Supplies,47,1892.36,2,2
+2025-01,Gulf Coast,Electronics,24,1304.76,2,2
+2025-01,Gulf Coast,Office Supplies,40,1700.0,1,1
+2025-01,Mid-Atlantic,Electronics,14,769.86,1,1
+2025-01,Mid-Atlantic,Furniture,3,1047.0,1,1
+2025-01,Southeast,Electronics,26,3679.74,2,2
+2025-01,Southeast,Furniture,9,3241.0,2,2
+2025-01,Southeast,Office Supplies,35,454.65,1,1
+2025-02,Gulf Coast,Furniture,5,995.0,1,1
+2025-02,Gulf Coast,Office Supplies,20,699.8,1,1
+2025-02,Mid-Atlantic,Electronics,25,2779.75,2,2
+2025-02,Southeast,Electronics,20,1279.8,2,2
+2025-02,Southeast,Furniture,12,3398.0,3,3
+2025-02,Southeast,Office Supplies,50,324.5,1,1
+2025-03,Gulf Coast,Electronics,29,3479.71,2,2
+2025-03,Gulf Coast,Furniture,3,867.0,1,1
+2025-03,Mid-Atlantic,Electronics,11,494.89,1,1
+2025-03,Mid-Atlantic,Office Supplies,30,1275.0,1,1
+2025-03,Southeast,Electronics,10,549.9,1,1
+2025-03,Southeast,Furniture,3,1047.0,1,1
+2025-03,Southeast,Office Supplies,125,1098.25,3,3
+2025-04,Gulf Coast,Office Supplies,42,1657.33,2,2
+2025-04,Mid-Atlantic,Electronics,9,494.91,1,1
+2025-04,Mid-Atlantic,Furniture,7,2063.0,2,2
+2025-04,Southeast,Electronics,32,4664.68,3,3
+2025-04,Southeast,Furniture,8,2042.0,2,2
+2025-05,Gulf Coast,Electronics,20,3899.8,2,2
+2025-05,Gulf Coast,Furniture,4,1796.0,1,1
+2025-05,Mid-Atlantic,Furniture,4,1156.0,1,1
+2025-05,Mid-Atlantic,Office Supplies,24,311.76,1,1
+2025-05,Southeast,Electronics,28,1004.72,2,2
+2025-05,Southeast,Furniture,2,698.0,1,1
+2025-05,Southeast,Office Supplies,86,673.14,2,2
+2025-06,Gulf Coast,Office Supplies,56,971.44,2,2
+2025-06,Mid-Atlantic,Electronics,13,909.87,1,1
+2025-06,Mid-Atlantic,Furniture,3,597.0,1,1
+2025-06,Southeast,Electronics,27,2934.73,3,3
+2025-06,Southeast,Furniture,7,1583.0,2,2
+2025-06,Southeast,Office Supplies,36,1530.0,1,1
+2025-07,Gulf Coast,Electronics,26,2809.74,2,2
+2025-07,Gulf Coast,Furniture,4,1156.0,1,1
+2025-07,Mid-Atlantic,Electronics,10,549.9,1,1
+2025-07,Mid-Atlantic,Office Supplies,33,1402.5,1,1
+2025-07,Southeast,Electronics,9,629.91,1,1
+2025-07,Southeast,Furniture,5,2045.0,2,2
+2025-07,Southeast,Office Supplies,78,701.22,2,2
+2025-08,Gulf Coast,Furniture,3,537.0,1,1
+2025-08,Gulf Coast,Office Supplies,28,1190.0,1,1
+2025-08,Mid-Atlantic,Electronics,20,3099.8,2,2
+2025-08,Mid-Atlantic,Office Supplies,44,395.56,1,1
+2025-08,Southeast,Electronics,31,1204.69,2,2
+2025-08,Southeast,Furniture,7,1993.0,2,2
+2025-08,Southeast,Office Supplies,15,524.85,1,1

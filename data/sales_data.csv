@@ -1,0 +1,201 @@
+OrderID,OrderDate,Region,State,ProductCategory,Product,Quantity,UnitPrice,SalesRep,CustomerID
+1001,2024-01-05,Southeast,Georgia,Electronics,Wireless Mouse,12,29.99,Marcus Johnson,C-1001
+1002,2024-01-08,Southeast,Georgia,Office Supplies,Copy Paper (Case),30,42.50,Marcus Johnson,C-1002
+1003,2024-01-10,Southeast,Florida,Electronics,USB-C Hub,8,54.99,Diana Reyes,C-1003
+1004,2024-01-12,Southeast,Alabama,Furniture,Ergonomic Chair,3,289.00,James Carter,C-1004
+1005,2024-01-14,Mid-Atlantic,Virginia,Electronics,Wireless Mouse,15,29.99,Sarah Kim,C-1005
+1006,2024-01-17,Mid-Atlantic,North Carolina,Office Supplies,Sticky Notes (Bulk),50,8.99,Robert Chen,C-1006
+1007,2024-01-19,Southeast,Tennessee,Furniture,Standing Desk,2,449.00,Marcus Johnson,C-1007
+1008,2024-01-22,Gulf Coast,Louisiana,Electronics,Bluetooth Keyboard,10,44.99,Carlos Mendez,C-1008
+1009,2024-01-25,Gulf Coast,Texas,Office Supplies,Printer Ink Set,20,34.99,Maria Santos,C-1009
+1010,2024-01-28,Southeast,Georgia,Electronics,Monitor 27in,5,319.99,Marcus Johnson,C-1001
+1011,2024-02-02,Southeast,Florida,Office Supplies,Binder Clips (Box),40,6.49,Diana Reyes,C-1010
+1012,2024-02-05,Mid-Atlantic,Virginia,Furniture,Filing Cabinet,4,179.00,Sarah Kim,C-1011
+1013,2024-02-07,Gulf Coast,Texas,Electronics,Webcam 1080p,14,69.99,Maria Santos,C-1012
+1014,2024-02-10,Southeast,Georgia,Furniture,Office Desk,3,349.00,Marcus Johnson,C-1002
+1015,2024-02-12,Southeast,Alabama,Office Supplies,Whiteboard Markers,25,12.99,James Carter,C-1013
+1016,2024-02-15,Mid-Atlantic,North Carolina,Electronics,USB-C Hub,9,54.99,Robert Chen,C-1014
+1017,2024-02-18,Gulf Coast,Louisiana,Furniture,Bookshelf,2,199.00,Carlos Mendez,C-1015
+1018,2024-02-20,Southeast,Tennessee,Electronics,Wireless Mouse,18,29.99,Marcus Johnson,C-1007
+1019,2024-02-22,Southeast,Florida,Furniture,Ergonomic Chair,5,289.00,Diana Reyes,C-1003
+1020,2024-02-25,Mid-Atlantic,Virginia,Office Supplies,Copy Paper (Case),35,42.50,Sarah Kim,C-1005
+1021,2024-03-01,Southeast,Georgia,Electronics,Bluetooth Keyboard,11,44.99,Marcus Johnson,C-1016
+1022,2024-03-04,Gulf Coast,Texas,Furniture,Standing Desk,3,449.00,Maria Santos,C-1017
+1023,2024-03-06,Southeast,Alabama,Electronics,Monitor 27in,4,319.99,James Carter,C-1004
+1024,2024-03-08,Mid-Atlantic,North Carolina,Office Supplies,Sticky Notes (Bulk),45,8.99,Robert Chen,C-1018
+1025,2024-03-11,Southeast,Florida,Electronics,Webcam 1080p,7,69.99,Diana Reyes,C-1019
+1026,2024-03-14,Gulf Coast,Louisiana,Office Supplies,Printer Ink Set,15,34.99,Carlos Mendez,C-1008
+1027,2024-03-17,Southeast,Tennessee,Furniture,Office Desk,2,349.00,Marcus Johnson,C-1020
+1028,2024-03-19,Mid-Atlantic,Virginia,Electronics,Wireless Mouse,20,29.99,Sarah Kim,C-1011
+1029,2024-03-22,Southeast,Georgia,Office Supplies,Binder Clips (Box),60,6.49,Marcus Johnson,C-1001
+1030,2024-03-25,Gulf Coast,Texas,Electronics,USB-C Hub,12,54.99,Maria Santos,C-1012
+1031,2024-04-01,Southeast,Florida,Furniture,Ergonomic Chair,4,289.00,Diana Reyes,C-1021
+1032,2024-04-03,Southeast,Alabama,Electronics,Monitor 27in,6,319.99,James Carter,C-1013
+1033,2024-04-05,Mid-Atlantic,North Carolina,Furniture,Filing Cabinet,5,179.00,Robert Chen,C-1022
+1034,2024-04-08,Gulf Coast,Louisiana,Electronics,Bluetooth Keyboard,8,44.99,Carlos Mendez,C-1015
+1035,2024-04-10,Southeast,Georgia,Office Supplies,Whiteboard Markers,30,12.99,Marcus Johnson,C-1023
+1036,2024-04-12,Southeast,Tennessee,Electronics,Webcam 1080p,10,69.99,Marcus Johnson,C-1007
+1037,2024-04-15,Mid-Atlantic,Virginia,Office Supplies,Copy Paper (Case),28,42.50,Sarah Kim,C-1024
+1038,2024-04-17,Gulf Coast,Texas,Furniture,Bookshelf,4,199.00,Maria Santos,C-1017
+1039,2024-04-20,Southeast,Florida,Electronics,Wireless Mouse,16,29.99,Diana Reyes,C-1003
+1040,2024-04-22,Southeast,Georgia,Furniture,Standing Desk,2,449.00,Marcus Johnson,C-1002
+1041,2024-05-01,Mid-Atlantic,North Carolina,Electronics,USB-C Hub,11,54.99,Robert Chen,C-1014
+1042,2024-05-03,Gulf Coast,Louisiana,Office Supplies,Sticky Notes (Bulk),55,8.99,Carlos Mendez,C-1025
+1043,2024-05-06,Southeast,Alabama,Furniture,Office Desk,3,349.00,James Carter,C-1026
+1044,2024-05-08,Southeast,Tennessee,Office Supplies,Printer Ink Set,18,34.99,Marcus Johnson,C-1020
+1045,2024-05-10,Southeast,Georgia,Electronics,Monitor 27in,7,319.99,Marcus Johnson,C-1016
+1046,2024-05-13,Mid-Atlantic,Virginia,Furniture,Ergonomic Chair,3,289.00,Sarah Kim,C-1027
+1047,2024-05-15,Gulf Coast,Texas,Electronics,Bluetooth Keyboard,13,44.99,Maria Santos,C-1028
+1048,2024-05-18,Southeast,Florida,Office Supplies,Binder Clips (Box),35,6.49,Diana Reyes,C-1010
+1049,2024-05-20,Southeast,Georgia,Electronics,Webcam 1080p,9,69.99,Marcus Johnson,C-1001
+1050,2024-05-23,Mid-Atlantic,North Carolina,Office Supplies,Copy Paper (Case),32,42.50,Robert Chen,C-1018
+1051,2024-06-01,Gulf Coast,Texas,Furniture,Standing Desk,4,449.00,Maria Santos,C-1029
+1052,2024-06-04,Southeast,Alabama,Electronics,Wireless Mouse,14,29.99,James Carter,C-1004
+1053,2024-06-06,Southeast,Florida,Furniture,Filing Cabinet,3,179.00,Diana Reyes,C-1019
+1054,2024-06-08,Mid-Atlantic,Virginia,Electronics,USB-C Hub,10,54.99,Sarah Kim,C-1005
+1055,2024-06-11,Southeast,Georgia,Office Supplies,Whiteboard Markers,22,12.99,Marcus Johnson,C-1023
+1056,2024-06-13,Gulf Coast,Louisiana,Furniture,Bookshelf,3,199.00,Carlos Mendez,C-1030
+1057,2024-06-15,Southeast,Tennessee,Electronics,Monitor 27in,5,319.99,Marcus Johnson,C-1031
+1058,2024-06-18,Mid-Atlantic,North Carolina,Electronics,Webcam 1080p,8,69.99,Robert Chen,C-1022
+1059,2024-06-20,Southeast,Georgia,Furniture,Ergonomic Chair,4,289.00,Marcus Johnson,C-1002
+1060,2024-06-23,Gulf Coast,Texas,Office Supplies,Printer Ink Set,22,34.99,Maria Santos,C-1009
+1061,2024-07-01,Southeast,Florida,Electronics,Bluetooth Keyboard,12,44.99,Diana Reyes,C-1021
+1062,2024-07-03,Southeast,Alabama,Office Supplies,Copy Paper (Case),25,42.50,James Carter,C-1026
+1063,2024-07-06,Mid-Atlantic,Virginia,Furniture,Office Desk,2,349.00,Sarah Kim,C-1032
+1064,2024-07-08,Gulf Coast,Louisiana,Electronics,Wireless Mouse,17,29.99,Carlos Mendez,C-1025
+1065,2024-07-10,Southeast,Georgia,Electronics,USB-C Hub,9,54.99,Marcus Johnson,C-1033
+1066,2024-07-13,Southeast,Tennessee,Furniture,Standing Desk,3,449.00,Marcus Johnson,C-1007
+1067,2024-07-15,Mid-Atlantic,North Carolina,Office Supplies,Sticky Notes (Bulk),48,8.99,Robert Chen,C-1034
+1068,2024-07-18,Gulf Coast,Texas,Electronics,Monitor 27in,6,319.99,Maria Santos,C-1012
+1069,2024-07-20,Southeast,Florida,Office Supplies,Binder Clips (Box),42,6.49,Diana Reyes,C-1003
+1070,2024-07-22,Southeast,Georgia,Furniture,Ergonomic Chair,5,289.00,Marcus Johnson,C-1001
+1071,2024-08-01,Mid-Atlantic,Virginia,Electronics,Webcam 1080p,11,69.99,Sarah Kim,C-1024
+1072,2024-08-04,Gulf Coast,Louisiana,Office Supplies,Whiteboard Markers,28,12.99,Carlos Mendez,C-1030
+1073,2024-08-06,Southeast,Alabama,Electronics,Bluetooth Keyboard,9,44.99,James Carter,C-1013
+1074,2024-08-08,Southeast,Tennessee,Office Supplies,Printer Ink Set,16,34.99,Marcus Johnson,C-1031
+1075,2024-08-11,Southeast,Georgia,Furniture,Office Desk,4,349.00,Marcus Johnson,C-1016
+1076,2024-08-13,Mid-Atlantic,North Carolina,Electronics,Wireless Mouse,19,29.99,Robert Chen,C-1014
+1077,2024-08-15,Gulf Coast,Texas,Furniture,Bookshelf,3,199.00,Maria Santos,C-1028
+1078,2024-08-18,Southeast,Florida,Electronics,USB-C Hub,13,54.99,Diana Reyes,C-1010
+1079,2024-08-20,Southeast,Georgia,Office Supplies,Copy Paper (Case),38,42.50,Marcus Johnson,C-1033
+1080,2024-08-22,Gulf Coast,Texas,Electronics,Monitor 27in,8,319.99,Maria Santos,C-1017
+1081,2024-09-01,Mid-Atlantic,Virginia,Furniture,Filing Cabinet,4,179.00,Sarah Kim,C-1027
+1082,2024-09-04,Southeast,Alabama,Electronics,Webcam 1080p,7,69.99,James Carter,C-1004
+1083,2024-09-06,Southeast,Florida,Furniture,Standing Desk,2,449.00,Diana Reyes,C-1019
+1084,2024-09-08,Gulf Coast,Louisiana,Electronics,Bluetooth Keyboard,11,44.99,Carlos Mendez,C-1008
+1085,2024-09-10,Southeast,Georgia,Office Supplies,Sticky Notes (Bulk),52,8.99,Marcus Johnson,C-1023
+1086,2024-09-13,Mid-Atlantic,North Carolina,Furniture,Ergonomic Chair,3,289.00,Robert Chen,C-1035
+1087,2024-09-15,Southeast,Tennessee,Electronics,Wireless Mouse,15,29.99,Marcus Johnson,C-1020
+1088,2024-09-18,Gulf Coast,Texas,Office Supplies,Binder Clips (Box),45,6.49,Maria Santos,C-1029
+1089,2024-09-20,Southeast,Georgia,Electronics,USB-C Hub,10,54.99,Marcus Johnson,C-1002
+1090,2024-09-22,Mid-Atlantic,Virginia,Office Supplies,Whiteboard Markers,20,12.99,Sarah Kim,C-1011
+1091,2024-10-01,Gulf Coast,Louisiana,Furniture,Office Desk,2,349.00,Carlos Mendez,C-1015
+1092,2024-10-03,Southeast,Florida,Electronics,Monitor 27in,9,319.99,Diana Reyes,C-1021
+1093,2024-10-06,Southeast,Alabama,Office Supplies,Copy Paper (Case),27,42.50,James Carter,C-1036
+1094,2024-10-08,Mid-Atlantic,North Carolina,Electronics,Bluetooth Keyboard,10,44.99,Robert Chen,C-1034
+1095,2024-10-10,Southeast,Georgia,Furniture,Bookshelf,5,199.00,Marcus Johnson,C-1001
+1096,2024-10-13,Southeast,Tennessee,Electronics,Webcam 1080p,8,69.99,Marcus Johnson,C-1031
+1097,2024-10-15,Gulf Coast,Texas,Furniture,Standing Desk,3,449.00,Maria Santos,C-1012
+1098,2024-10-18,Mid-Atlantic,Virginia,Electronics,USB-C Hub,12,54.99,Sarah Kim,C-1005
+1099,2024-10-20,Southeast,Florida,Office Supplies,Printer Ink Set,19,34.99,Diana Reyes,C-1003
+1100,2024-10-22,Gulf Coast,Texas,Electronics,Wireless Mouse,21,29.99,Maria Santos,C-1037
+1101,2024-11-01,Southeast,Georgia,Furniture,Ergonomic Chair,6,289.00,Marcus Johnson,C-1016
+1102,2024-11-04,Southeast,Alabama,Electronics,Monitor 27in,5,319.99,James Carter,C-1026
+1103,2024-11-06,Mid-Atlantic,North Carolina,Office Supplies,Sticky Notes (Bulk),40,8.99,Robert Chen,C-1018
+1104,2024-11-08,Gulf Coast,Louisiana,Electronics,Bluetooth Keyboard,14,44.99,Carlos Mendez,C-1025
+1105,2024-11-11,Southeast,Tennessee,Furniture,Filing Cabinet,3,179.00,Marcus Johnson,C-1020
+1106,2024-11-13,Southeast,Florida,Electronics,Webcam 1080p,10,69.99,Diana Reyes,C-1010
+1107,2024-11-15,Mid-Atlantic,Virginia,Furniture,Office Desk,3,349.00,Sarah Kim,C-1032
+1108,2024-11-18,Gulf Coast,Texas,Office Supplies,Whiteboard Markers,26,12.99,Maria Santos,C-1009
+1109,2024-11-20,Southeast,Georgia,Electronics,USB-C Hub,11,54.99,Marcus Johnson,C-1033
+1110,2024-11-22,Southeast,Alabama,Office Supplies,Binder Clips (Box),38,6.49,James Carter,C-1013
+1111,2024-12-01,Mid-Atlantic,North Carolina,Electronics,Wireless Mouse,22,29.99,Robert Chen,C-1035
+1112,2024-12-04,Gulf Coast,Louisiana,Furniture,Standing Desk,2,449.00,Carlos Mendez,C-1030
+1113,2024-12-06,Southeast,Florida,Office Supplies,Copy Paper (Case),33,42.50,Diana Reyes,C-1019
+1114,2024-12-08,Southeast,Georgia,Electronics,Monitor 27in,8,319.99,Marcus Johnson,C-1002
+1115,2024-12-10,Southeast,Tennessee,Office Supplies,Printer Ink Set,14,34.99,Marcus Johnson,C-1007
+1116,2024-12-12,Gulf Coast,Texas,Electronics,Webcam 1080p,12,69.99,Maria Santos,C-1017
+1117,2024-12-15,Mid-Atlantic,Virginia,Furniture,Ergonomic Chair,4,289.00,Sarah Kim,C-1024
+1118,2024-12-17,Southeast,Alabama,Electronics,Bluetooth Keyboard,10,44.99,James Carter,C-1036
+1119,2024-12-19,Southeast,Georgia,Furniture,Bookshelf,4,199.00,Marcus Johnson,C-1023
+1120,2024-12-22,Gulf Coast,Louisiana,Office Supplies,Sticky Notes (Bulk),50,8.99,Carlos Mendez,C-1015
+1121,2025-01-03,Southeast,Georgia,Electronics,Monitor 27in,10,319.99,Marcus Johnson,C-1001
+1122,2025-01-06,Southeast,Florida,Furniture,Ergonomic Chair,5,289.00,Diana Reyes,C-1021
+1123,2025-01-09,Mid-Atlantic,Virginia,Electronics,USB-C Hub,14,54.99,Sarah Kim,C-1011
+1124,2025-01-12,Gulf Coast,Texas,Office Supplies,Copy Paper (Case),40,42.50,Maria Santos,C-1029
+1125,2025-01-15,Southeast,Alabama,Electronics,Wireless Mouse,16,29.99,James Carter,C-1004
+1126,2025-01-18,Mid-Atlantic,North Carolina,Furniture,Office Desk,3,349.00,Robert Chen,C-1022
+1127,2025-01-20,Gulf Coast,Louisiana,Electronics,Webcam 1080p,9,69.99,Carlos Mendez,C-1008
+1128,2025-01-23,Southeast,Tennessee,Furniture,Standing Desk,4,449.00,Marcus Johnson,C-1031
+1129,2025-01-25,Southeast,Georgia,Office Supplies,Whiteboard Markers,35,12.99,Marcus Johnson,C-1016
+1130,2025-01-28,Gulf Coast,Texas,Electronics,Bluetooth Keyboard,15,44.99,Maria Santos,C-1037
+1131,2025-02-01,Southeast,Florida,Office Supplies,Binder Clips (Box),50,6.49,Diana Reyes,C-1003
+1132,2025-02-04,Mid-Atlantic,Virginia,Electronics,Monitor 27in,7,319.99,Sarah Kim,C-1005
+1133,2025-02-06,Southeast,Georgia,Furniture,Filing Cabinet,5,179.00,Marcus Johnson,C-1033
+1134,2025-02-09,Gulf Coast,Louisiana,Office Supplies,Printer Ink Set,20,34.99,Carlos Mendez,C-1025
+1135,2025-02-11,Southeast,Alabama,Furniture,Ergonomic Chair,4,289.00,James Carter,C-1026
+1136,2025-02-14,Mid-Atlantic,North Carolina,Electronics,Wireless Mouse,18,29.99,Robert Chen,C-1014
+1137,2025-02-16,Southeast,Tennessee,Electronics,USB-C Hub,8,54.99,Marcus Johnson,C-1020
+1138,2025-02-19,Gulf Coast,Texas,Furniture,Bookshelf,5,199.00,Maria Santos,C-1012
+1139,2025-02-21,Southeast,Georgia,Electronics,Webcam 1080p,12,69.99,Marcus Johnson,C-1002
+1140,2025-02-24,Southeast,Florida,Furniture,Standing Desk,3,449.00,Diana Reyes,C-1010
+1141,2025-03-01,Mid-Atlantic,Virginia,Office Supplies,Copy Paper (Case),30,42.50,Sarah Kim,C-1027
+1142,2025-03-04,Gulf Coast,Texas,Electronics,Monitor 27in,9,319.99,Maria Santos,C-1017
+1143,2025-03-06,Southeast,Alabama,Office Supplies,Sticky Notes (Bulk),42,8.99,James Carter,C-1013
+1144,2025-03-08,Southeast,Georgia,Furniture,Office Desk,3,349.00,Marcus Johnson,C-1001
+1145,2025-03-11,Mid-Atlantic,North Carolina,Electronics,Bluetooth Keyboard,11,44.99,Robert Chen,C-1035
+1146,2025-03-13,Gulf Coast,Louisiana,Furniture,Ergonomic Chair,3,289.00,Carlos Mendez,C-1030
+1147,2025-03-15,Southeast,Tennessee,Office Supplies,Whiteboard Markers,28,12.99,Marcus Johnson,C-1007
+1148,2025-03-18,Southeast,Florida,Electronics,USB-C Hub,10,54.99,Diana Reyes,C-1019
+1149,2025-03-20,Southeast,Georgia,Office Supplies,Binder Clips (Box),55,6.49,Marcus Johnson,C-1023
+1150,2025-03-22,Gulf Coast,Texas,Electronics,Wireless Mouse,20,29.99,Maria Santos,C-1028
+1151,2025-04-01,Mid-Atlantic,Virginia,Furniture,Standing Desk,3,449.00,Sarah Kim,C-1032
+1152,2025-04-04,Southeast,Alabama,Electronics,Webcam 1080p,8,69.99,James Carter,C-1036
+1153,2025-04-06,Southeast,Georgia,Electronics,Monitor 27in,11,319.99,Marcus Johnson,C-1016
+1154,2025-04-09,Gulf Coast,Louisiana,Office Supplies,Copy Paper (Case),25,42.50,Carlos Mendez,C-1015
+1155,2025-04-11,Mid-Atlantic,North Carolina,Furniture,Filing Cabinet,4,179.00,Robert Chen,C-1034
+1156,2025-04-13,Southeast,Florida,Electronics,Bluetooth Keyboard,13,44.99,Diana Reyes,C-1021
+1157,2025-04-15,Southeast,Tennessee,Furniture,Bookshelf,3,199.00,Marcus Johnson,C-1031
+1158,2025-04-18,Gulf Coast,Texas,Office Supplies,Printer Ink Set,17,34.99,Maria Santos,C-1009
+1159,2025-04-20,Southeast,Georgia,Furniture,Ergonomic Chair,5,289.00,Marcus Johnson,C-1002
+1160,2025-04-22,Mid-Atlantic,Virginia,Electronics,USB-C Hub,9,54.99,Sarah Kim,C-1024
+1161,2025-05-01,Southeast,Florida,Office Supplies,Sticky Notes (Bulk),46,8.99,Diana Reyes,C-1010
+1162,2025-05-04,Gulf Coast,Texas,Electronics,Monitor 27in,10,319.99,Maria Santos,C-1037
+1163,2025-05-06,Southeast,Alabama,Furniture,Office Desk,2,349.00,James Carter,C-1004
+1164,2025-05-08,Mid-Atlantic,North Carolina,Office Supplies,Whiteboard Markers,24,12.99,Robert Chen,C-1018
+1165,2025-05-10,Southeast,Georgia,Electronics,Wireless Mouse,17,29.99,Marcus Johnson,C-1033
+1166,2025-05-13,Gulf Coast,Louisiana,Electronics,Webcam 1080p,10,69.99,Carlos Mendez,C-1008
+1167,2025-05-15,Southeast,Tennessee,Office Supplies,Binder Clips (Box),40,6.49,Marcus Johnson,C-1020
+1168,2025-05-18,Mid-Atlantic,Virginia,Furniture,Ergonomic Chair,4,289.00,Sarah Kim,C-1005
+1169,2025-05-20,Southeast,Florida,Electronics,Bluetooth Keyboard,11,44.99,Diana Reyes,C-1003
+1170,2025-05-22,Gulf Coast,Texas,Furniture,Standing Desk,4,449.00,Maria Santos,C-1029
+1171,2025-06-01,Southeast,Georgia,Office Supplies,Copy Paper (Case),36,42.50,Marcus Johnson,C-1001
+1172,2025-06-04,Southeast,Alabama,Electronics,USB-C Hub,7,54.99,James Carter,C-1026
+1173,2025-06-06,Mid-Atlantic,North Carolina,Furniture,Bookshelf,3,199.00,Robert Chen,C-1022
+1174,2025-06-08,Gulf Coast,Louisiana,Office Supplies,Printer Ink Set,18,34.99,Carlos Mendez,C-1025
+1175,2025-06-10,Southeast,Tennessee,Electronics,Monitor 27in,6,319.99,Marcus Johnson,C-1007
+1176,2025-06-13,Southeast,Florida,Furniture,Filing Cabinet,4,179.00,Diana Reyes,C-1019
+1177,2025-06-15,Mid-Atlantic,Virginia,Electronics,Webcam 1080p,13,69.99,Sarah Kim,C-1011
+1178,2025-06-18,Gulf Coast,Texas,Office Supplies,Sticky Notes (Bulk),38,8.99,Maria Santos,C-1012
+1179,2025-06-20,Southeast,Georgia,Electronics,Bluetooth Keyboard,14,44.99,Marcus Johnson,C-1023
+1180,2025-06-22,Southeast,Alabama,Furniture,Ergonomic Chair,3,289.00,James Carter,C-1013
+1181,2025-07-01,Mid-Atlantic,Virginia,Office Supplies,Copy Paper (Case),33,42.50,Sarah Kim,C-1027
+1182,2025-07-04,Gulf Coast,Texas,Electronics,Wireless Mouse,19,29.99,Maria Santos,C-1017
+1183,2025-07-06,Southeast,Georgia,Furniture,Standing Desk,3,449.00,Marcus Johnson,C-1016
+1184,2025-07-08,Mid-Atlantic,North Carolina,Electronics,USB-C Hub,10,54.99,Robert Chen,C-1035
+1185,2025-07-11,Southeast,Florida,Office Supplies,Whiteboard Markers,30,12.99,Diana Reyes,C-1021
+1186,2025-07-13,Gulf Coast,Louisiana,Electronics,Monitor 27in,7,319.99,Carlos Mendez,C-1030
+1187,2025-07-15,Southeast,Tennessee,Furniture,Office Desk,2,349.00,Marcus Johnson,C-1031
+1188,2025-07-18,Southeast,Alabama,Electronics,Webcam 1080p,9,69.99,James Carter,C-1036
+1189,2025-07-20,Southeast,Georgia,Office Supplies,Binder Clips (Box),48,6.49,Marcus Johnson,C-1002
+1190,2025-07-22,Gulf Coast,Texas,Furniture,Ergonomic Chair,4,289.00,Maria Santos,C-1028
+1191,2025-08-01,Mid-Atlantic,Virginia,Electronics,Bluetooth Keyboard,12,44.99,Sarah Kim,C-1032
+1192,2025-08-04,Southeast,Florida,Furniture,Bookshelf,3,199.00,Diana Reyes,C-1010
+1193,2025-08-06,Southeast,Georgia,Electronics,Wireless Mouse,20,29.99,Marcus Johnson,C-1033
+1194,2025-08-08,Gulf Coast,Louisiana,Office Supplies,Copy Paper (Case),28,42.50,Carlos Mendez,C-1015
+1195,2025-08-11,Mid-Atlantic,North Carolina,Electronics,Monitor 27in,8,319.99,Robert Chen,C-1014
+1196,2025-08-13,Southeast,Alabama,Office Supplies,Printer Ink Set,15,34.99,James Carter,C-1004
+1197,2025-08-15,Southeast,Tennessee,Electronics,USB-C Hub,11,54.99,Marcus Johnson,C-1020
+1198,2025-08-18,Gulf Coast,Texas,Furniture,Filing Cabinet,3,179.00,Maria Santos,C-1009
+1199,2025-08-20,Southeast,Georgia,Furniture,Office Desk,4,349.00,Marcus Johnson,C-1001
+1200,2025-08-22,Mid-Atlantic,Virginia,Office Supplies,Sticky Notes (Bulk),44,8.99,Sarah Kim,C-1024
